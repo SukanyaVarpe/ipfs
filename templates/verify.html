@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Verify Certificate</title></head>
+<body>
+    <h2>Verify Certificate</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required><br><br>
+        <button type="submit">Verify</button>
+    </form>
+
+    {% if result == True %}
+    <h3>✅ Certificate is Authentic</h3>
+    {% elif result == False %}
+    <h3>❌ Certificate is Fake or Altered</h3>
+    {% endif %}
+</body>
+</html>

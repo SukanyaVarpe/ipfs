@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Student Wallet</title></head>
+<body>
+    <h2>Student Wallet</h2>
+    <ul>
+        {% for f in files %}
+        <li><a href="/static/certificates/{{ f.split('.')[0] }}.png">{{ f }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
